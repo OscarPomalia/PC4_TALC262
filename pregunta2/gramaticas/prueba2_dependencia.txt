@@ -1,0 +1,27 @@
+{
+
+  "noterminales": ["S", "A", "B", "C", "D"],
+
+  "terminales": ["a", "b", "c", "d"],
+
+  "simbolo_inicial": "S",
+
+  "reglas": [
+
+    "S->aA",
+
+    "S->BD",
+
+    "A->aA",
+
+    "A->a",
+
+    "B->bB",
+
+    "C->c",
+
+    "D->d"
+
+  ]
+
+}
