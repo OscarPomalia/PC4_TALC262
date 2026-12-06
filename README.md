@@ -5,10 +5,10 @@
 **Docente:** Víctor Melchor  
 
 ## Integrantes del Grupo
-* Oscar Alberto Pomalia Suyo
-* Adriel Espinoza
-* Brian La Torre
-* Sebastian De la Cruz
+* Oscar Alberto Pomalia Suyo (`20240385I`)
+* Adriel Espinoza (`20243502F`)
+* Brian La Torre (`20240398C`)
+* Sebastian De la Cruz (`20242054J`)
 
 ---
 
