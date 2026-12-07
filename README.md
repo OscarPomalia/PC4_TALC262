@@ -30,6 +30,7 @@ PC4_TALC262/
 │   ├── gui_limpieza.py         # Clase AplicacionLimpiezaGUI (3 paneles encadenados G → G1 → G2)
 │   ├── main.py                 # Punto de entrada ejecutable
 │   └── gramaticas/             # prueba1_ejemplo.txt, prueba2_dependencia.txt, prueba3_final252.txt
+├── Informe Técnico PC4 - Teoría de Autómatas, Lenguajes y Computación.pdf
 ├── requirements.txt            # Dependencias (nltk>=3.8)
 ├── .gitignore                  # Reglas en UTF-8 para excluir __pycache__ y archivos temporales
 └── README.md
